@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NammaNext60 | AI Video Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <h2>NAMMA<span>NEXT60</span></h2>
+  <span class="status">AI VIDEO STUDIO</span>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <p class="tag">YOUR PERSONAL AI VIDEO AGENT</p>
+    <h1>Create Videos.<br><span>Automate Everything.</span></h1>
+    <p>Turn your ideas into engaging videos with AI.</p>
+  </section>
+
+  <section class="generator">
+    <h2>Create a New Video</h2>
+
+    <label for="topic">Enter your video topic</label>
+    <textarea id="topic" placeholder="Example: 5 future technologies changing the world"></textarea>
+
+    <div class="settings">
+      <div>
+        <label for="duration">Video duration</label>
+        <select id="duration">
+          <option value="60">1 minute</option>
+          <option value="120">2 minutes</option>
+          <option value="180">3 minutes</option>
+          <option value="240">4 minutes</option>
+          <option value="300" selected>5 minutes</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="format">Video format</label>
+        <select id="format">
+          <option value="9:16">9:16 Vertical</option>
+          <option value="16:9">16:9 Landscape</option>
+          <option value="1:1">1:1 Square</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="language">Language</label>
+        <select id="language">
+          <option>English</option>
+          <option>Tamil</option>
+          <option>Hindi</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="style">Video style</label>
+        <select id="style">
+          <option>Documentary</option>
+          <option>Educational</option>
+          <option>Motivational</option>
+          <option>Technology</option>
+          <option>Storytelling</option>
+        </select>
+      </div>
+    </div>
+
+    <button id="generateBtn" onclick="generateVideo()">
+      ✨ Generate AI Video
+    </button>
+
+    <p id="message" role="status">Your AI video projects will appear here.</p>
+  </section>
+
+  <section class="library">
+    <h2>My Video Projects</h2>
+    <div id="videoList" class="video-list">
+      <p>No projects yet. Start creating your first video!</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  NAMMA NEXT 60 · CREATE · AUTOMATE · INNOVATE
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
